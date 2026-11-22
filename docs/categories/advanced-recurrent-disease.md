@@ -13,6 +13,8 @@ Research notes and filed articles for **advanced & recurrent disease**.
 
 ## Filed items
 
+- [Radium-223 and fracture prevention](../updates/2026-11-23.md) — In Japanese claims data, bone-protecting medicine use was associated with fewer subsequent fractures, but the study could not establish cause or rule out early harms. Ask the oncology team to explain the fracture-prevention and monitoring plan for the specific regimen.
+
 - [2026-11-16 weekly scan](../updates/2026-11-16.md) — TRAP's prespecified single-arm analysis associated detectable ctDNA with shorter disease control after SBRT for oligoprogression, but cannot show who benefits from SBRT versus no SBRT. ctDNA negativity is not proof of absent systemic disease; treatment decisions remain multidisciplinary. The exercise cohort adds supportive-care feasibility evidence during ADT, with major attrition and no control group.
 
 - [2026-11-09 weekly scan](../updates/2026-11-09.md) — Advanced-disease update: prospective CAPTURE data show that BRCA1/2, ATM, CHEK2, FANCA, CDK12 and other HRR alterations should be interpreted gene by gene rather than as one prognostic class; an international survey of 102 lutetium-177 PSMA centres found major variation in post-treatment radiation precautions, supporting written centre-specific safety instructions.

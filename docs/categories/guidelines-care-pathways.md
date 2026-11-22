@@ -13,6 +13,8 @@ Research notes and filed articles for **guidelines & care pathways**.
 
 ## Filed items
 
+- [French AFU guidance, 2026–2028](../updates/2026-11-23.md) — The localized-disease guidance puts MRI in context with clinical findings and lab results. For recurrence after local treatment, ask what molecular imaging would change and whether waiting for it would delay a time-sensitive salvage discussion. These are French recommendations, not Australian access rules.
+
 - [2026-11-16 weekly scan](../updates/2026-11-16.md) — New final ACS 2026 early-detection guideline adds risk-/age-adapted screening and repeat-PSA-to-MRI/biomarker triage; US recommendations need local interpretation. NCCN still lists Version 1.2027 and no further within-window EAU/AUA/NICE recommendation change was verified. ASCO and detailed NICE development pages had access limitations. Cancer Australia's fetched information-page date is **23 July 2025**, correcting the previous scan's July 2026 label rather than indicating a new guideline.
 
 - [2026-11-09 weekly scan](../updates/2026-11-09.md) — Guideline watch: NCCN continues to list Prostate Cancer Version 1.2027; EAU remains on its 2026 limited update; AUA/SUO public pages continue to show 2026 guidance; NICE lists ongoing development/consultation work; and Cancer Australia's information page shows a July 2026 update. No new final within-window prostate-specific recommendation change was verified.
