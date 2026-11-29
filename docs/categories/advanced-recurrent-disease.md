@@ -13,6 +13,8 @@ Research notes and filed articles for **advanced & recurrent disease**.
 
 ## Filed items
 
+- [Treatment decisions in metastatic disease](../updates/2026-11-30.md#metastatic-hormone-sensitive-disease-overall-survival-and-age) — STOPCAP separates cancer-specific from overall survival when adding abiraterone to initial hormone therapy; age alone is not a treatment rule. After hormone resistance develops, TRITON3 distinguishes delaying progression from extending life in BRCA-altered disease. A separate diabetes study supports asking who will monitor glucose, not switching drugs on a group average.
+
 - [Radium-223 and fracture prevention](../updates/2026-11-23.md) — In Japanese claims data, bone-protecting medicine use was associated with fewer subsequent fractures, but the study could not establish cause or rule out early harms. Ask the oncology team to explain the fracture-prevention and monitoring plan for the specific regimen.
 
 - [2026-11-16 weekly scan](../updates/2026-11-16.md) — TRAP's prespecified single-arm analysis associated detectable ctDNA with shorter disease control after SBRT for oligoprogression, but cannot show who benefits from SBRT versus no SBRT. ctDNA negativity is not proof of absent systemic disease; treatment decisions remain multidisciplinary. The exercise cohort adds supportive-care feasibility evidence during ADT, with major attrition and no control group.

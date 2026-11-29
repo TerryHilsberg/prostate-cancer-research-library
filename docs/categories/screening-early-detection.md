@@ -24,6 +24,8 @@ ACS generally discourages routine screening from 75 or with life expectancy <10 
 
 ## Filed items
 
+- [Repeated PSA screening: benefits and harms per 1,000 invited](../updates/2026-11-30.md#psa-screening-what-happens-to-1000-people-invited) — A systematic review puts prostate cancer deaths prevented, metastatic cancers prevented, false positives and overdiagnosis on the same 20-year scale. These estimates are for screening, not PSA follow-up after treatment.
+
 - [2026-11-16 weekly scan](../updates/2026-11-16.md) — New ACS guideline and supporting systematic review; older-age/comorbidity screening modeling; and evidence mapping of biomarkers alongside MRI. Decision-map changes emphasize the purpose of testing, risk group, health/life expectancy and follow-up safety-netting.
 
 - [2026-10-05 weekly scan](../updates/2026-10-05.md) — Screening/early-detection watch: an abridged Cochrane review of PSA screening trials finds likely prostate-cancer-specific mortality reduction but persistent uncertainty about overall mortality, overdiagnosis, biopsy harms, and still-immature mortality evidence for PSA-plus-MRI/reflex-biomarker pathways.

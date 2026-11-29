@@ -13,6 +13,8 @@ Research notes and filed articles for **diagnostic workup**.
 
 ## Filed items
 
+- [Follow-up after a first prostate MRI](../updates/2026-11-30.md#when-the-first-mri-does-not-lead-to-a-diagnosis) — In Danish routine care, an equivocal scan carried different five-year risks according to PSA density. If biopsy is deferred, ask who will review the next PSA and what would prompt another MRI or biopsy.
+
 - [2026-11-02 weekly scan](../updates/2026-11-02.md) — Diagnostic-workup watch: a seven-study systematic review suggests patient-level mpMRI performance may be broadly preserved in men taking finasteride/dutasteride-class medicines, but peripheral-zone lesion conspicuity may change and evidence for unchanged PSA-density biopsy thresholds rests largely on one cohort; medication exposure should therefore be explicit in PSA/MRI/biopsy interpretation rather than treated as a reassuring rule-out shortcut.
 - [2026-10-19 weekly scan](../updates/2026-10-19.md) — Diagnostic-workup watch: the large multinational SCARLET-1 external validation supports radiologist-supervised AI as a possible MRI second-reader/quality tool but shows meaningful site and image-quality variation; the randomized FAST trial suggests immediate frozen-section assessment of targeted cores may reduce core burden in selected PI-RADS 4–5 pathways, but requires specialized workflow and multicenter confirmation before systematic cores are omitted more broadly.
 - [2026-10-12 weekly scan](../updates/2026-10-12.md) — Diagnostic-workup watch: repeat MRI change scoring with PRECISE and repeat PSA density may help structure biopsy-deferral follow-up, while a large repeat-MRI cohort suggests PSA-density velocity adds little beyond current PSA density, PI-RADS, age, and clinical context.

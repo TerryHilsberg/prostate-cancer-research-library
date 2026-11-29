@@ -38,6 +38,8 @@ Be especially cautious with:
 
 ## Filed items
 
+- [How often does radiation follow prostatectomy?](../updates/2026-11-30.md#before-prostatectomy-how-often-does-radiation-follow) — An English NHS cohort gives five-year estimates by preoperative grade, stage and PSA. Ask about the chance and side effects of needing both treatments rather than comparing surgery alone with radiation alone. Receipt of radiation is not itself a recurrence rate.
+
 - [PACE-NODES: early bowel effects](../updates/2026-11-23.md) — In high-risk localized disease, treating pelvic nodes as well as the prostate in five sessions increased moderate or worse bowel effects within 12 weeks (28.0% versus 21.3%). Cancer-control and late safety results are pending. Ask what benefit the extra treatment area might offer and whether bowel dose limits can be met.
 
 - [2026-11-16 weekly scan](../updates/2026-11-16.md) — SRAM randomized phase II follow-up found worse patient-reported bowel quality of life at 9–12 months after five once-weekly prostate-plus-pelvis fractions despite no statistically significant difference in grade ≥2 toxicity. This does not establish equivalence, long-term safety, or a new routine pelvic-node SBRT standard.

@@ -13,6 +13,8 @@ Research notes and filed articles for **guidelines & care pathways**.
 
 ## Filed items
 
+- [England: a family history question in primary care](../updates/2026-11-30.md#family-history-when-does-a-screening-question-become-a-genetics-question) — New GP advice distinguishes a family pattern that warrants genetics assessment from a decision about PSA testing. It is for people without symptoms, not a rule for evaluating symptoms or for surveillance after treatment.
+
 - [French AFU guidance, 2026–2028](../updates/2026-11-23.md) — The localized-disease guidance puts MRI in context with clinical findings and lab results. For recurrence after local treatment, ask what molecular imaging would change and whether waiting for it would delay a time-sensitive salvage discussion. These are French recommendations, not Australian access rules.
 
 - [2026-11-16 weekly scan](../updates/2026-11-16.md) — New final ACS 2026 early-detection guideline adds risk-/age-adapted screening and repeat-PSA-to-MRI/biomarker triage; US recommendations need local interpretation. NCCN still lists Version 1.2027 and no further within-window EAU/AUA/NICE recommendation change was verified. ASCO and detailed NICE development pages had access limitations. Cancer Australia's fetched information-page date is **23 July 2025**, correcting the previous scan's July 2026 label rather than indicating a new guideline.
