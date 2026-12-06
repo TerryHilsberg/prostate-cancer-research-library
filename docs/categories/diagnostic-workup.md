@@ -13,6 +13,9 @@ Research notes and filed articles for **diagnostic workup**.
 
 ## Filed items
 
+- **After an elevated screening PSA:** Repeating PSA before MRI may avoid scans and biopsies but delay some significant diagnoses. Ask who will review the next result even if it falls. The [PROBASE model and its limits](../updates/2026-12-07.md) concern screening at ages 45–54, not symptoms or PSA after treatment.
+- **Before a repeat biopsy:** Ask about the sampling route, pain relief and infection plan. In [PREVENT-2](https://pubmed.ncbi.nlm.nih.gov/43131010/), the transperineal route detected more Grade Group 2 or higher cancers and was slightly more painful. Neither route was shown to be infection-free: the repeat-biopsy trial had too few infections to establish a difference.
+
 - [Follow-up after a first prostate MRI](../updates/2026-11-30.md#when-the-first-mri-does-not-lead-to-a-diagnosis) — In Danish routine care, an equivocal scan carried different five-year risks according to PSA density. If biopsy is deferred, ask who will review the next PSA and what would prompt another MRI or biopsy.
 
 - [2026-11-02 weekly scan](../updates/2026-11-02.md) — Diagnostic-workup watch: a seven-study systematic review suggests patient-level mpMRI performance may be broadly preserved in men taking finasteride/dutasteride-class medicines, but peripheral-zone lesion conspicuity may change and evidence for unchanged PSA-density biopsy thresholds rests largely on one cohort; medication exposure should therefore be explicit in PSA/MRI/biopsy interpretation rather than treated as a reassuring rule-out shortcut.

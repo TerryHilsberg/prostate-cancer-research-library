@@ -8,6 +8,9 @@ This category is for evidence that helps patients discuss which localized treatm
 
 ## Key patient questions
 
+- **If nerve sparing is feasible:** Would rapid pathology during surgery change how much tissue can be spared? [NeuroSAFE PROOF](https://pubmed.ncbi.nlm.nih.gov/43119874/) found better two-year erectile recovery in men with good baseline function; it did not establish equal long-term cancer control.
+- **If considering proton therapy for intermediate-risk disease:** What benefit is expected from adding short-term hormone therapy for my risk subgroup? [PCG GU003](https://pubmed.ncbi.nlm.nih.gov/43110146/) saw only three failures; it did not establish that omitting hormone therapy is equally effective.
+
 - Is my disease low, favourable intermediate, unfavourable intermediate, high risk, or locally advanced?
 - Is the cancer unifocal/unilateral and MRI-visible, or multifocal/bilateral and better suited to whole-gland treatment?
 - What are the benefits, harms, and uncertainties of surgery, external-beam radiotherapy, brachytherapy, focal radiation boost, or focal ablation?

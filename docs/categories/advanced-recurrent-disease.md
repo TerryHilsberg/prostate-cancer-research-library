@@ -13,6 +13,9 @@ Research notes and filed articles for **advanced & recurrent disease**.
 
 ## Filed items
 
+- **Nodal recurrence after previous radiation:** If the team proposes 15 rather than 25 visits, ask how it will account for the previous radiation field and monitor late bowel and bladder effects. [RHAPSODY](https://pubmed.ncbi.nlm.nih.gov/43137945/) was a small randomized safety trial, not proof of equal safety or disease control.
+- **HRR-altered metastatic hormone-sensitive disease:** If talazoparib is being considered alongside enzalutamide and hormone suppression, ask how appetite, weight and tolerability will be monitored. [TALAPRO-3 patient reports](https://pubmed.ncbi.nlm.nih.gov/43139050/) found similar average quality-of-life scores for most measures but more appetite loss; averages cannot predict an individual’s experience.
+
 - [Treatment decisions in metastatic disease](../updates/2026-11-30.md#metastatic-hormone-sensitive-disease-overall-survival-and-age) — STOPCAP separates cancer-specific from overall survival when adding abiraterone to initial hormone therapy; age alone is not a treatment rule. After hormone resistance develops, TRITON3 distinguishes delaying progression from extending life in BRCA-altered disease. A separate diabetes study supports asking who will monitor glucose, not switching drugs on a group average.
 
 - [Radium-223 and fracture prevention](../updates/2026-11-23.md) — In Japanese claims data, bone-protecting medicine use was associated with fewer subsequent fractures, but the study could not establish cause or rule out early harms. Ask the oncology team to explain the fracture-prevention and monitoring plan for the specific regimen.

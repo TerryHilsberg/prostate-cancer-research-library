@@ -13,6 +13,8 @@ Research notes and filed articles for **guidelines & care pathways**.
 
 ## Filed items
 
+- **PSMA PET and radiation:** Before a scan, ask which positive or negative findings would change the proposed radiation field or treatment goal. The December 2026 [ESTRO–EAU–EANM consensus](https://pubmed.ncbi.nlm.nih.gov/43112873/) covers initial staging and recurrence. Expert agreement on how to use a result is not proof that every scan-driven change improves survival.
+
 - [England: a family history question in primary care](../updates/2026-11-30.md#family-history-when-does-a-screening-question-become-a-genetics-question) — New GP advice distinguishes a family pattern that warrants genetics assessment from a decision about PSA testing. It is for people without symptoms, not a rule for evaluating symptoms or for surveillance after treatment.
 
 - [French AFU guidance, 2026–2028](../updates/2026-11-23.md) — The localized-disease guidance puts MRI in context with clinical findings and lab results. For recurrence after local treatment, ask what molecular imaging would change and whether waiting for it would delay a time-sensitive salvage discussion. These are French recommendations, not Australian access rules.
