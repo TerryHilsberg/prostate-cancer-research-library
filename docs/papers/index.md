@@ -4,7 +4,7 @@ This section can hold deeper notes on individual papers or curated paper collect
 
 ## Curated collections
 
-- [Exercise and Prostate Cancer: Evidence Map](exercise-prostate-cancer-evidence/index.md) — best available evidence on exercise/physical activity before diagnosis, after diagnosis, during treatment, and after treatment/survivorship.
+- [Exercise and Prostate Cancer: Evidence Map](exercise-prostate-cancer-evidence/index.md) — best available evidence on exercise/physical activity before diagnosis, after diagnosis, during treatment, and after treatment/survivorship; includes a [2026 BJSM survival-review appraisal and INTERVAL-GAP4 correction](exercise-prostate-cancer-evidence/index.md#exercise-survival-review-2026).
 - [Nutrition and Prostate Cancer: Evidence Map](nutrition-prostate-cancer-evidence/index.md) — best available evidence on diet, dietary patterns, metabolic health, fasting mimicking diet/protein-IGF-mTOR questions, and selected supplements before diagnosis, after diagnosis, during treatment, and after treatment/survivorship.
 - [Blood Pressure, Hypertension, and Prostate Cancer: Evidence Map](blood-pressure-prostate-cancer-evidence/index.md) — literature review on blood pressure/hypertension, prostate cancer incidence/fatal risk, recurrence uncertainty, and treatment-related hypertension/cardiovascular risk.
 - [Coronary and Cardiovascular Risk by Radical Treatment Type: Evidence Map](cardiovascular-risk-by-radical-treatment-prostate-cancer-evidence/index.md) — evidence on coronary conditions, cardiovascular morbidity, and cardiovascular mortality after radical prostatectomy versus definitive radiotherapy, with attention to disease stage/risk group, ADT exposure, age, and prior cardiovascular disease.

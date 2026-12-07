@@ -1,6 +1,9 @@
 # Exercise and Prostate Cancer: Evidence Map
 
-Retrieved: **2026-09-15**  
+Original review: **2026-09-15**; focused survival-review appraisal and INTERVAL-GAP4 correction: **2026-12-07**. Older sections were not comprehensively re-reviewed.
+
+**New:** [Does the 2026 randomised-trial survival review change prostate-cancer advice?](#exercise-survival-review-2026)
+
 Category: **Exercise**  
 Scope: exercise/physical activity before diagnosis, after diagnosis, during treatment, and after treatment.
 
@@ -12,7 +15,7 @@ Scope: exercise/physical activity before diagnosis, after diagnosis, during trea
 | Phase | Best-supported conclusion | Strength of evidence | Practical question for clinician |
 |---|---|---|---|
 | **Before diagnosis / incidence** | Physical activity is clearly beneficial for general health, but prostate-cancer-specific incidence findings are mixed. Meta-analyses suggest little or no association with total prostate cancer incidence; some studies suggest lower risk of advanced/aggressive or fatal disease. | Moderate for "mixed/uncertain total incidence"; lower-to-moderate for advanced/fatal subtypes | Does my overall health profile make exercise especially important regardless of uncertain prostate-cancer incidence effects? |
-| **After diagnosis** | Observational cohorts consistently associate higher post-diagnosis activity, especially brisk walking/vigorous activity, with lower all-cause mortality and possibly lower prostate-cancer-specific mortality/progression. The Courneya podcast reinforces that this is a reason to discuss exercise early, but not proof that exercise alone controls prostate cancer. | Moderate observational evidence; not proof of causation | What activity level is safe for my risk group and treatment plan, and should I get an oncology-exercise referral now rather than waiting until deconditioned? |
+| **After diagnosis** | Observational cohorts consistently associate higher post-diagnosis activity, especially brisk walking/vigorous activity, with lower all-cause mortality and possibly lower prostate-cancer-specific mortality/progression. The 2026 cross-cancer RCT review adds indirect survival evidence, not a prostate-specific survival estimate or proof that exercise alone controls prostate cancer.[1] | Moderate observational evidence; not proof of causation | What activity level is safe for my risk group and treatment plan, and should I get an oncology-exercise referral now rather than waiting until deconditioned? |
 | **During active treatment** | Randomized trials and reviews support aerobic and resistance exercise for fatigue, physical fitness, strength, body composition, and quality of life during radiation and ADT. Courneya's prostate-specific radiotherapy RCT and ADT discussion make resistance training especially relevant when testosterone suppression threatens muscle, fat, bone, fatigue, and metabolic health. | Moderate interventional evidence for function/QoL; limited for survival/cancer-control endpoints | Should I be referred to physiotherapy or an exercise physiologist during treatment, and should my plan include both aerobic and resistance work? |
 | **After treatment / survivorship** | Exercise rehabilitation and pelvic-floor muscle training can help selected post-treatment problems, especially urinary incontinence after prostatectomy and fatigue/function after treatment. | Moderate for pelvic-floor training; moderate/variable for broader rehabilitation outcomes | What post-treatment exercise or pelvic-floor program is appropriate, supervised, and timed safely? |
 
@@ -48,7 +51,7 @@ The most directly relevant patient evidence is observational. Kenfield et al. (2
 
 RCTs and systematic reviews support exercise as supportive care. Segal et al. (2009) tested resistance or aerobic exercise during radiation. Horgan and O'Donovan (2018) summarized RCTs during radiotherapy. For ADT, resistance and combined programs are especially relevant because ADT can worsen body composition, muscle, strength, metabolic risk, fatigue, and bone health. Houben et al. (2023), Alibhai et al. (2024), and Toohey et al. (2022) support feasibility and functional benefits of exercise programs in men on ADT.
 
-**Interpretation:** exercise during treatment is best framed as symptom/function/risk-factor support, not as a proven anti-cancer treatment.
+**Interpretation:** direct prostate evidence supports symptom/function/risk-factor goals. The [new cross-cancer survival synthesis](#exercise-survival-review-2026) broadens the oncology rationale beyond supportive care alone, but it does not prove prostate-specific survival benefit or justify replacing indicated treatment.[1][3]
 
 ### Podcast update: Kerry Courneya on exercise oncology across the cancer-care continuum
 
@@ -71,7 +74,70 @@ The FoundMyFitness interview with Kerry Courneya is useful for this prostate-can
 
 Post-treatment evidence is strongest for specific functional outcomes. Pelvic-floor muscle exercise is relevant after radical prostatectomy; Baumann et al. (2022) found supervised pelvic-floor muscle exercise more effective than unsupervised exercise for urinary incontinence recovery. Broader exercise oncology guidance (Campbell et al. 2019) supports exercise to improve fatigue, physical function, and quality of life across cancer survivorship, with tailoring to cancer type, treatment effects, and safety risks.
 
-**Interpretation:** after treatment, exercise is mainly a recovery, function, quality-of-life, and long-term health strategy. Evidence for recurrence/survival benefit is promising but mostly observational.
+**Interpretation:** for prostate cancer, exercise remains an important recovery, function, quality-of-life and long-term health strategy. Prostate-specific recurrence/survival evidence is still largely observational; the [2026 cross-cancer RCT synthesis](#exercise-survival-review-2026) strengthens the wider oncology survival rationale but does not establish a prostate-specific survival effect.[1][3]
+
+## 2026 randomised-trial survival review: what changes after a prostate cancer diagnosis? {#exercise-survival-review-2026}
+
+_Focused appraisal: 7 December 2026. This is adjacent, cross-cancer evidence—not a new prostate-specific survival trial._
+
+**Bottom line:** Yes, this review adds something beyond the CHALLENGE colon-cancer trial already on this page: it pools randomised exercise interventions and strengthens the broader case that structured exercise can have benefits beyond symptoms and fitness.[1][4] **It does not establish that exercise reduces prostate-cancer mortality by 23%, nor does it justify replacing cancer treatment or prescribing a universal high-intensity programme.** The main text reports no prostate-specific pooled survival estimate, and its population differs substantially from older men receiving prostate-cancer treatment.[1]
+
+### Paper identification and relevance
+
+**Tzang C-C, Luo C-A, Kuo VF-H, et al.** *Structured exercise interventions and survival outcomes in patients with cancer: systematic review and meta-analysis of randomised controlled trials.* **British Journal of Sports Medicine. 2026;60:1434–1442.** DOI **10.1136/bjsports-2026-111664**; PMID **42744658**; PROSPERO **CRD420251245153**. DOI/title/volume/pages were cross-checked with Crossref and the indexed abstract.[1][2]
+
+The search ran through **20 December 2025** and included **21 RCTs, 8,449 participants**, although different subsets contributed to each endpoint.[1] **88% were women; 75.3% of the total cohort had breast cancer; weighted average age was approximately 54 years.** The subgroup comparison was breast versus non-breast cancer—not a prostate-specific analysis.[1]
+
+**Selection score: 8.5/10** — evidence quality 2.5/3; patient relevance 2/2; recency 1/1; prostate-pathway applicability 1/2; clarity of limitations 1/1; source credibility 1/1. Included as important adjacent evidence, with substantial indirectness for prostate-specific survival decisions.
+
+### Results: keep the endpoints and populations separate
+
+| Endpoint | Pooled result | What it means for this library |
+|---|---|---|
+| **Overall survival** | HR **0.77**, 95% CI **0.65–0.92**; 11 RCTs, **3,828** participants | A lower death hazard in these mixed-cancer trials, not a prostate-specific effect size or an absolute survival gain.[1] |
+| **Disease-free survival** | HR **0.83**, 95% CI **0.72–0.95**; 7 RCTs, **5,077** participants | A composite including recurrence, second primary cancer or death; not simply a reduction in prostate recurrence.[1] |
+| **All-cause mortality** | RR **0.82**, 95% CI **0.70–0.97**; 13 RCTs, **5,492** participants | Fixed-time mortality risk; not interchangeable with the time-to-event HR. These participants overlap with other endpoint analyses.[1] |
+| **Cancer-specific mortality** | RR **0.74**, 95% CI **0.57–0.96**; 6 RCTs, **2,048** participants | Cancer deaths across the included settings, not specifically prostate-cancer deaths.[1] |
+| **Progression-free survival** | HR **1.06**, 95% CI **0.89–1.26**; 5 RCTs, **762** participants | No statistically clear benefit; the review rated this evidence low certainty. It neither proves benefit nor establishes that exercise has no effect on progression.[1] |
+
+The authors rated the four positive survival/mortality outcomes **moderate certainty**, not high certainty; pathological complete response also did not show a statistically clear benefit.[1] The OS HR corresponds to a **23% lower relative hazard**, not 23 percentage points of extra survival, 23% longer life, or a personalised prostate-cancer risk reduction.[1] This pooled result does not supply a single prostate-specific absolute benefit or number needed to treat.
+
+### Critical appraisal: qualifications the headline does not convey
+
+- **Cancer-type indirectness is the central limitation.** A breast-dominated pooled effect cannot establish the size of benefit during prostate active surveillance, after prostatectomy, during ADT, or in metastatic prostate cancer.[1]
+- **The subgroup headline is stronger than the interaction evidence.** The abstract highlights early-stage, aerobic and high-adherence groups, but the results state that **no subgroup showed a statistically significant between-subgroup interaction**.[1] “Significant in one subgroup, not significant in another” does not establish that one stage or exercise modality benefits more.[1]
+- **Do not drop resistance training.** Only one OS study assessed resistance exercise alone, leaving that estimate imprecise; a nonsignificant result does not establish that resistance training is ineffective or inferior.[1] This review is not a reason to remove the muscle/strength component of an individualised prostate/ADT exercise plan.
+- **Adherence analyses are exploratory, not a randomised exercise-dose comparison.** The review sometimes used per-protocol or adherent-only estimates for the ≥70%-adherence analysis.[1] People who remain well enough to adhere can have a better prognosis for reasons besides exercise, so the stronger association does not prove a causal threshold or mean that worsening cancer reflects insufficient effort.[1]
+- **Small-study/publication effects temper certainty.** Egger's test suggested possible small-study effects for OS; trim-and-fill shifted the estimate to HR **0.83**, 95% CI **0.69–1.00**, with the upper limit reaching the null at reported precision.[1] This sensitivity analysis is not a definitive correction, but it makes an unqualified claim of settled survival benefit inappropriate.[1]
+- **It is a synthesis, not another independent trial cohort.** CHALLENGE is included and was already discussed here; adding this review does not create a second independent confirmation of that same colon-cancer result.[1][4] Follow-up, exercise prescriptions, co-interventions and trial populations vary, and the review itself calls for trials designed and powered for long-term survival endpoints.[1]
+- **Clinical outcome signals do not verify a proposed mechanism.** The findings do not prove that myokines, glucose competition, immune changes or tumour perfusion caused the survival differences; the existing prostate serum/cell-line studies remain mechanistic evidence rather than clinical survival proof.[1]
+
+### Important correction to the INTERVAL-GAP4 description
+
+The earlier wording on this page described INTERVAL-GAP4 using the **planned 866-person enrolment**. Its published **January 2026 feasibility/implementation report**, Kenfield et al., DOI **10.1016/j.euros.2025.12.001**, PMID **41561488**, reports that recruitment **stopped early**, with **145 men randomised: 75 intervention and 70 control**.[3] This changes how the trial should be described, but early closure is not a negative survival result.[3]
+
+The report concerned feasibility, adherence and implementation; **survival, fitness and biomarker efficacy outcomes were to be reported separately**.[3] The median intervention adherence was 84% in this selected cohort; 19 study-related adverse events were reported, all in the intervention arm, reinforcing the need for individualisation and monitoring rather than a blanket assertion that intense exercise is risk-free.[3] A targeted publication search on 7 December 2026 did not identify a subsequent definitive survival efficacy paper; this is a search finding, not a guarantee that no unindexed conference update exists.
+
+### What changes—and what does not—in the patient-facing analysis?
+
+| Previous interpretation | Updated interpretation |
+|---|---|
+| Broader oncology survival evidence is promising, with CHALLENGE as an adjacent example. | The new RCT-only synthesis strengthens that broader rationale beyond a single trial, but its pooled estimate remains indirect for prostate cancer.[1][4] |
+| Prostate post-diagnosis activity/survival evidence is largely observational. | **Retained.** This paper does not establish a prostate-specific survival effect; the direct prostate efficacy gap is not closed by a cross-cancer meta-analysis.[1][3] |
+| Exercise is useful for supportive care and function. | **Retained**, while avoiding the blanket cross-cancer claim that exercise can only ever be supportive. Potential cancer-outcome benefits should be distinguished from the established prostate functional goals.[1][3] |
+| Await a planned large INTERVAL-GAP4 survival trial. | **Corrected:** distinguish planned enrolment from the much smaller actual trial and the published implementation report from survival efficacy results.[3] |
+
+For a clinician discussion, ask:
+
+- Which expected benefits in my disease setting are supported directly—fatigue, fitness, muscle/strength, function or cancer outcomes—and which are extrapolated from other cancers?
+- Can an oncology physiotherapist or accredited exercise physiologist help build a sustainable aerobic **and** resistance plan, rather than copying a survival headline or a generic intense programme?
+- How should the plan adapt to ADT, surgery recovery, cardiovascular disease, anaemia, fatigue, falls risk, bone pain or metastases?
+- What adherence support and flexible/home-based options would make participation realistic, and what symptoms should trigger review?
+- Are prostate-specific exercise efficacy results or appropriate trials now available for my stage and treatment?
+
+**Safety and scope:** educational only, not a recommendation to start, stop or alter cancer treatment. The primary exercise trials show why monitoring still matters: in CHALLENGE, musculoskeletal adverse events occurred in **18.5% versus 11.5%** of participants; INTERVAL-GAP4 used screening and adapted its programme for clinical status and bone metastasis locations.[3][4]
+
+**Appraisal boundary:** the article body and indexed abstract were reviewed, alongside the primary CHALLENGE and INTERVAL-GAP4 reports. Separate BMJ table/supplement downloads were blocked or timed out; the complete trial-level dataset was not independently re-extracted or reanalysed. Accordingly, this review does **not** assert an independently verified count of prostate-cancer trials, and it does not convert an unreported prostate-specific estimate into an assumption of zero benefit. Older material on this evidence-map page was not comprehensively re-reviewed.
 
 ## Selected papers
 
@@ -347,7 +413,7 @@ The closest published expansion is an **INTERVAL-GAP4 mechanistic substudy** in 
 
 A separate acute high-intensity interval exercise study in **9** trained men with advanced prostate cancer found short-term rises in myokines and suppression of DU145 growth when exposed to post-exercise serum. The **MYEX** protocol plans mechanistic comparisons of aerobic versus resistance exercise effects on myokines, extracellular vesicles, and prostate cancer cell lines in **32** patients, but it is not a large outcomes trial.
 
-The much larger related trial is **INTERVAL-GAP4** — a multicentre phase III trial of intense exercise in metastatic prostate cancer with estimated enrolment of **866** and overall survival as the primary endpoint. However, it is **not simply a larger version** of the serum/cell-line myokine experiment, and definitive clinical outcome results have not yet been posted.
+The related **INTERVAL-GAP4** trial was designed as a multicentre phase III survival study with **planned enrolment of 866**, but its January 2026 implementation report states that recruitment stopped early after **145 men were randomised (75 intervention, 70 control)**.[3] It is **not simply a larger version** of the serum/cell-line myokine experiment; that publication reports feasibility and implementation, not survival efficacy.[3] See the [December 2026 appraisal and correction](#exercise-survival-review-2026).
 
 **Patient-facing interpretation:** exercise can change circulating factors in men with prostate cancer, and small lab studies suggest post-exercise serum can suppress prostate cancer cell-line growth. But this mechanism has **not yet been proven in a large clinical trial** to slow prostate cancer progression or improve survival.
 
@@ -562,3 +628,10 @@ This evidence strengthens the Exercise category by adding a structured distincti
 3. **Supportive-care exercise during treatment** — stronger randomized evidence for fatigue, fitness, strength, function, and quality of life.
 4. **Precision exercise medicine** — emerging framework: exercise type, timing, intensity, supervision, body-composition assessment, bone safety, and treatment phase matter.
 5. **Post-treatment rehabilitation** — strongest for targeted problems such as urinary incontinence after prostatectomy and general survivorship function.
+
+## Sources
+
+[1] https://bjsm.bmj.com/content/60/18/1434 — Tzang et al. Structured exercise interventions and survival outcomes (2026)
+[2] https://pubmed.ncbi.nlm.nih.gov/42744658
+[3] https://pubmed.ncbi.nlm.nih.gov/41561488
+[4] https://pubmed.ncbi.nlm.nih.gov/40450658
