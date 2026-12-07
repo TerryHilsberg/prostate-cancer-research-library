@@ -2,7 +2,7 @@
 
 Weekly research updates and focused evidence updates are listed here in reverse chronological order.
 
-- [2026-12-07 — Weekly prostate cancer literature and guideline scan](2026-12-07.md) — Repeat PSA and biopsy, erectile recovery after nerve-sparing surgery, PSMA PET in radiation planning, shorter nodal radiation, and quality of life on combination therapy.
+- [2026-12-07 — BULLSEYE video audit + weekly prostate cancer literature and guideline scan](2026-12-07.md) — Added lutetium/ADT-deferral trial review and critique of MRD/cure claims; preserves the weekly scan on repeat PSA and biopsy, erectile recovery, PSMA PET, nodal radiation and combination-therapy quality of life.
 
 - [2026-11-30 — Weekly prostate cancer literature and guideline scan](2026-11-30.md) — PSA screening benefits and harms; England’s new family-history advice; follow-up after MRI; radiation after surgery; and survival and diabetes outcomes in metastatic disease.
 - [2026-11-23 — Weekly prostate cancer literature and guideline scan](2026-11-23.md) — Bowel effects of pelvic-node radiation; French guidance on imaging and salvage timing; interpreting surgical grade, genomic risk and fracture risk with radium-223.

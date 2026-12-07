@@ -1,6 +1,8 @@
 # PSMA PET/CT in Prostate Cancer Diagnosis, Staging, Recurrence, and Treatment: Evidence Map
 
-_Retrieved: 2026-07-04_
+_Original review retrieved: 2026-07-04. Focused BULLSEYE/video audit and US regulatory-context update: 2026-12-07; older sections were not comprehensively re-reviewed._
+
+**New:** [BULLSEYE: lutetium, ADT deferral and MRD/cure claims](#2026-bullseye-can-lutetium-replace-adt-or-prove-cure).
 
 **Category:** Imaging & biomarkers; risk stratification & staging; advanced & recurrent disease  
 **Scope:** Patient-facing synthesis of where prostate-specific membrane antigen (PSMA) PET/CT fits in the prostate-cancer journey: initial diagnostic work-up, staging before curative-intent treatment, biochemical recurrence after treatment, selection for PSMA-targeted radioligand therapy, and selected issues in treatment monitoring.
@@ -16,7 +18,7 @@ _Retrieved: 2026-07-04_
 | **When is PSMA PET/CT strongest before treatment?** | Strongest evidence is for **staging higher-risk localized or locally advanced prostate cancer** before curative-intent surgery or radiotherapy. The randomized proPSMA trial found PSMA PET/CT more accurate than CT plus bone scan. | "Given my PSA, Grade Group, MRI stage, and risk category, am I in the group where PSMA PET/CT is likely to change staging or the treatment field?" |
 | **What if PSA rises after surgery or radiation?** | PSMA PET/CT is a major tool for localizing biochemical recurrence, often detecting disease when conventional imaging is negative. Detection increases with PSA level, but useful findings can occur at relatively low PSA. | "At my current PSA and PSA doubling time, would a PSMA PET result change salvage radiation, metastasis-directed therapy, systemic therapy, or surveillance?" |
 | **Can a negative PSMA PET/CT rule out disease?** | No. Microscopic disease can be below PET resolution or have low PSMA expression. A negative scan may still support treatment such as early salvage radiotherapy if other risk factors indicate it. | "If my scan is negative, what treatment or monitoring would still be recommended based on pathology and PSA kinetics?" |
-| **Why does PSMA PET matter for advanced disease?** | It can identify whether tumors express enough PSMA to consider PSMA-targeted radioligand therapy such as lutetium-177 PSMA-617 in selected metastatic castration-resistant settings. | "Does my disease meet imaging and clinical eligibility for PSMA-targeted therapy, and do we need FDG PET to look for PSMA-negative aggressive disease?" |
+| **Why does PSMA PET matter for advanced disease?** | It can identify whether tumours express enough PSMA for radioligand therapy. Eligibility now also includes specified hormone-sensitive combination regimens in the US; that is distinct from investigational ADT-free strategies and from Australian access rules. See the [December 2026 update](#where-lunar-and-current-approvals-fit).[14][15] | "Does my disease meet imaging and clinical eligibility for PSMA-targeted therapy, and do we need FDG PET to look for PSMA-negative aggressive disease?" |
 | **Can PSMA PET/CT be used to monitor ongoing treatment?** | It may help clarify response or progression in some advanced-disease settings, but routine monitoring schedules are not as standardized as PSA, symptoms, CT/bone imaging, and treatment-specific assessments. | "What result on PSMA PET would actually change my current treatment plan, and what are the alternatives for monitoring?" |
 | **Do I need to avoid exercise the day before a PSMA PET/CT?** | I found no PSMA-specific study or joint EANM/SNMMI PSMA PET/CT guideline instruction proving that 24-hour exercise avoidance is required. The 24-hour rule is well established for **FDG PET/CT**, where exercised muscles can take up more glucose tracer. Follow the imaging centre's instructions, but ask whether the restriction is PSMA-specific or a general PET precaution. | "Is ordinary walking acceptable, and are you mainly asking me to avoid strenuous running, cycling, gym/resistance training, or heavy exertion?" |
 
@@ -99,6 +101,83 @@ With longer follow-up, TheraP did **not** show an overall-survival difference be
 The later **PSMAfore** trial, in taxane-naive PSMA-positive metastatic castration-resistant prostate cancer after progression on one androgen-receptor pathway inhibitor, reported improved radiographic progression-free survival in earlier publications; a 2025 patient-reported-outcomes analysis found delayed worsening of quality of life, pain, and symptomatic skeletal events with lutetium-177 PSMA-617 compared with ARPI change.[^psmafore]
 
 **Patient interpretation:** PSMA PET is not just a map in advanced disease; it can be a treatment-selection test. But eligibility depends on cancer stage, prior treatments, blood counts, kidney function, symptoms, whole-body disease pattern, PSMA expression, possible PSMA-negative lesions, and drug availability/reimbursement.
+
+## 2026 BULLSEYE: can lutetium replace ADT or prove cure?
+
+_Focused evidence update and video audit: 7 December 2026. Categories: advanced/recurrent disease, therapies, PSMA imaging and biomarkers._
+
+!!! warning "Promising disease control is not proof of cure"
+    BULLSEYE supports discussing an ADT-deferral strategy in carefully selected men with **recurrent**, PSMA-positive, hormone-sensitive disease.[7][9] It did **not** compare lutetium with actively administered ADT, demonstrate an overall-survival advantage, or establish a cure.[7] A negative PET scan, undetectable PSA or negative MRD blood test cannot certify that every cancer cell has been eliminated.[7][13][17]
+
+### Why this was added, and what was already covered
+
+The trigger was Dr Valentin Rubanov's video, **“Stage 4 Prostate Cancer to Undetectable: A Real Patient Case”**, published 4 December 2026.[1] The timestamped transcript was retrieved and checked, including its study discussion around 7:00 and MRD/cure claims around 10:06; the underlying patient records and audio accuracy were not independently verified.[1] The quoted **25 versus 5 months** result matches **BULLSEYE**, published in *The Lancet Oncology*, not a comparison against active hormone treatment.[1][7]
+
+Before this update, searches of the repository and live website search index found **no BULLSEYE name, trial DOI, video ID or Rubanov-specific evaluation**. The related [LUNAR follow-up was already reviewed on 19 October](../../updates/2026-10-19.md#4-lunar-phase-2-update-radioligand-therapy-before-sbrt-delayed-progression-in-selected-oligorecurrent-disease). This section fills a specific gap rather than presenting the entire radioligand approach as newly discovered.
+
+### The primary study, not just the video
+
+**Privé BM, Noordzij W, Muselaers CHJ, et al.** *[177Lu]Lu-PSMA-617 in oligometastatic hormone sensitive prostate cancer (BULLSEYE): an open-label, randomised, phase 2 study.* **Lancet Oncology. 2026;27:461–469.** DOI **10.1016/S1470-2045(25)00762-4**; PMID **41926960**; registry **NCT04443062**. The DOI/title were cross-checked against Crossref. A May correction fixes the article title; it is not a reported reversal of the efficacy findings.[7][9][10]
+
+| Question | Verified study detail |
+|---|---|
+| **Who was studied?** | Men with biochemical recurrence after prostatectomy or radiotherapy, hormone-sensitive disease, good performance status, PSA above 1 µg/L, and PSA doubling time below six months. The registry specifies **one to five PSMA-positive bone/nodal metastases**, substantial tracer uptake and no remaining suitable/accepted local treatment option. This is not the whole stage-IV population.[7][9] |
+| **How large?** | **58 in the reported per-protocol comparison: 29 per group**; median follow-up **27 months**. This was a small, open-label phase 2 trial, not a large confirmatory phase 3 survival trial.[7] |
+| **What treatment?** | Two cycles of **7.4 GBq lutetium-177 PSMA-617**, six weeks apart, with two further cycles under specified residual-disease and toxicity conditions. The median delivered was four cycles; this is a study description, not a personal dosing recommendation.[7] |
+| **What comparator?** | **Active monitoring with deferred ADT.** The paper states: “The control group did not receive treatment but underwent active monitoring for disease progression.” The registry permitted crossover to lutetium at progression.[7][9] |
+| **Main result?** | Progression during the first 30 weeks: **2/29 versus 27/29**. Median progression-free survival: **25 versus 5 months**; HR **0.07**, 95% CI **0.03–0.17**. These are results against monitoring/deferred ADT, not against active ADT or ADT plus an androgen-receptor pathway inhibitor (ARPI).[7] |
+| **Which endpoint?** | Progression proportion and time to progression; the registry's primary criteria include PSA doubling from baseline or clinical progression. This should not be paraphrased as the time until **any** PSA increase, nor as cancer-specific or overall survival.[7][9] |
+| **Harms?** | In the treated group: grade 1 dry mouth **19/29 (66%)**, fatigue **16/29 (55%)**, nausea **14/29 (48%)**; grade 3 dry eyes **1/29 (3%)** and lymphocyte decrease **3/29 (10%)**. No treatment-related grade 4 adverse events or deaths were reported. “Mostly low-grade” is accurate; “without toxicity” is not.[7] |
+
+**Selection assessment: 8.5/10** — evidence quality 2/3; decision relevance 2/2; recency 1/1; pathway applicability 1.5/2; limitations 1/1; source credibility 1/1. It warrants inclusion as randomized, clinically relevant evidence, but not a rewrite of the standard metastatic treatment pathway.[7][9] The small, selected cohort, open-label design, per-protocol analysis, crossover and limited follow-up constrain the inference.[7][9]
+
+### Audit of the video's central claims
+
+| Video claim | Evidence-based interpretation |
+|---|---|
+| **“The study compared standard ADT therapy with lutetium”; 25 versus 5 months.** | **Incorrect comparator.** The numerical result is real, but the control group was monitored with ADT deferred, not actively treated with ADT. This cannot establish that lutetium is superior to ADT or modern ADT-based combination therapy.[1][7][9] |
+| **The case shows how newly diagnosed stage-IV disease can be cured without ADT.** | The video describes an individual with metastases present at initial diagnosis, whereas BULLSEYE enrolled recurrence **after prior definitive local treatment**. A case history cannot establish comparative effectiveness, general applicability, or cure; the trial establishes disease-control benefit in a different, selected setting.[1][7][9] |
+| **Lutetium attaches “only to cancer cells” and destroys all unseen cancer cells.** | **PSMA-targeted is not cancer-exclusive.** The drug links lutetium-177 to a PSMA-binding ligand—not to the PSA blood-test protein. Radiation also reaches normal tissues and neighbouring cells. FDA dosimetry identifies substantial exposure to tear/salivary glands, kidneys, bowel and bladder. Activity against some occult disease is plausible; guaranteed eradication of every microscopic cell is not established.[1][6][15] |
+| **ADT/chemotherapy merely hold cancer back, unlike a definitive lutetium cure.** | This framing obscures clinically meaningful outcomes. ADT-based combinations have an established role in metastatic disease; a new treatment's different mechanism does not demonstrate superior survival or cure. Treatment benefit and harm must be compared within the same disease state and regimen.[8][14][15] |
+| **One quarter had undetectable PSA three years later.** | The accessible final-paper abstract does **not** verify this exact denominator and uniformly sustained three-year duration. It reports median follow-up of 27 months. The video statement is **not adopted here as a verified three-year cure/response rate**; a complete biochemical response is not itself proof of cure.[1][7] |
+| **An undetectable MRD test “confirms a full victory” and tells us for sure whether relapse will occur.** | **Not supported.** A blood assay can miss disease below its detection limit or with little DNA shedding. The transcript does not supply enough assay-specific validation information to certify cure or quantify this patient's future relapse risk.[1][13][17] |
+| **PSA remaining detectable after radiation proves residual cancer.** | Not by itself. When the prostate remains in place after radiation, normal prostate cells can still produce PSA. Clinicians interpret the trend, nadir, timing and imaging; this differs from expectations after prostatectomy.[1][12] |
+
+The video transcript also gives an internally awkward “70 months” interval despite a 2021 diagnosis and other follow-up intervals. This could be a transcription or dubbing error. The case timeline should not be treated as independently documented trial-level evidence.[1]
+
+### Why a negative MRD result is encouraging but not a cure certificate
+
+“MRD” means minimal/measurable residual disease; some assays look for **circulating tumour DNA (ctDNA)** rather than counting every intact tumour cell.[13][17] A tumour-informed test can track mutations found in a patient's tumour, but “not detected” still means **not detected in that sample with that assay**, not “no cancer exists anywhere.”[13][17]
+
+Test sensitivity, shedding, sample volume and timing all matter.[13][17]
+
+A useful prostate-specific caution comes from **Hennigan et al., JCO Precision Oncology (2019)**, DOI **10.1200/PO.19.00176**, PMID **31528835**.[13] In a 112-man localized-disease cohort, with personalized targeted analyses in nine cases, ctDNA was not detected even in high-risk patients who later had recurrent disease.[13] **This older localized-disease study does not measure the performance of today's commercial MRD assays or the video's patient's test.**[13] It illustrates why an undetectable blood result cannot automatically exclude prostate cancer.[13]
+
+ESMO's 2022 ctDNA recommendations explicitly discuss false-negative results and distinguish validated mutation testing to guide some advanced-cancer therapies from other investigational applications.[17] Those recommendations are cited for the test-interpretation principle, not as a complete December 2026 survey of every newer assay or every cancer type.[17] Prognostic association, response tracking, and proven benefit from changing treatment on a test result are different questions.[17]
+
+**Better wording for the reported case:** “An encouraging sustained remission, with no disease detected by the reported PSA, imaging and blood-test assessments at those times; ongoing follow-up remains necessary.”[1][13][17]
+
+The report alone does not establish permanent eradication.[1][13][17]
+
+### Where LUNAR and current approvals fit
+
+**LUNAR is related but distinct.** Its initial randomized phase 2 report tested two cycles of **lutetium-177 PNT2002 before SBRT versus SBRT alone** in oligorecurrent disease.[6] It randomized 92 men; five control-arm participants withdrew immediately, leaving 87 in the reported analysis.[6] Median PFS was **17.6 versus 7.4 months**, HR **0.37**.[6] The investigators reported that **64% of the combination group had progressed** at that analysis and called for phase 3 confirmation.[6] That supports disease-control activity, not a cure claim; its 2026 follow-up was already covered in this library.[6]
+
+**Do not confuse an ADT-free research strategy with a hormone-backbone approval.** As checked on 7 December 2026, the FDA reports a **31 July 2026** expansion of Pluvicto into PSMA-positive metastatic hormone-sensitive/androgen-pathway-modulation-naïve or sensitive disease **with ARPI therapy**.[14] PSMAddition used concurrent medical or surgical testosterone suppression in both arms; the prescribing information also requires a GnRH analogue or prior bilateral orchiectomy.[14][15] This is not approval of routine ADT-free lutetium monotherapy.[14][15]
+
+That is **US regulatory context**, not a claim about current Australian TGA indications, PBS reimbursement or a particular centre's eligibility rules. For Australian care, ask the specialist team to distinguish approved funded treatment, off-label access and clinical-trial access, and to confirm the applicable rules.
+
+### Questions for the treating team
+
+- Does my situation resemble **oligorecurrence after definitive treatment**, or disease metastatic at first diagnosis? Which trial actually matches it?
+- Is the proposed goal symptom relief, a longer interval before ADT, longer progression-free survival, longer life, or cure—and which of those has been demonstrated?
+- What would the alternative be: monitoring, SBRT, salvage-field radiation, ADT plus ARPI, or another strategy? Was that exact alternative tested?
+- Does all clinically relevant disease express PSMA, and how would low-PSMA or discordant lesions affect treatment selection?
+- What kidney, blood-count, salivary/tear-gland and radiation-safety monitoring would be needed, including after repeated SBRT or radioligand treatment?
+- For an MRD result: what assay, detection limit, baseline detectability and prostate-specific validation apply, and would it change care beyond PSA, symptoms and imaging?
+- What remains on the follow-up plan if PSA, PET and MRD all become undetectable?
+
+**Repository impact:** adds BULLSEYE and this claim-by-claim audit to the existing PSMA evidence map, linked from therapies, advanced/recurrent disease, imaging/biomarkers and the combined 7 December update. No recommendation to stop, omit or postpone prescribed ADT, and no wholesale change to the patient decision map. **Educational only; discuss treatment and monitoring with qualified clinicians.**
 
 ## Practical limitations and pitfalls
 
@@ -280,3 +359,17 @@ The main uncertainty is not whether PSMA PET/CT sees more disease than older ima
 [^therap]: Hofman MS, et al. 177Lu-PSMA-617 versus cabazitaxel in metastatic castration-resistant prostate cancer (TheraP). *Lancet*. 2021. PMID: [33581798](https://pubmed.ncbi.nlm.nih.gov/33581798/).
 [^therap-os]: Hofman MS, et al. Overall survival with 177Lu-PSMA-617 versus cabazitaxel in metastatic castration-resistant prostate cancer (TheraP). *Lancet Oncology*. 2024. PMID: [38043558](https://pubmed.ncbi.nlm.nih.gov/38043558/).
 [^psmafore]: Morris MJ, et al./PSMAfore investigators. Health-related quality of life, pain, and symptomatic skeletal events with 177Lu-PSMA-617 in progressive metastatic castration-resistant prostate cancer (PSMAfore). *Lancet Oncology*. 2025. PMID: [40441170](https://pubmed.ncbi.nlm.nih.gov/40441170/).
+
+## Sources
+
+[1] https://www.youtube.com/watch?v=M8xiIpjf7k4
+[6] https://pmc.ncbi.nlm.nih.gov/articles/PMC12711279
+[7] https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(25)00762-4/abstract
+[8] https://www.cancer.gov/types/prostate/prostate-hormone-therapy-fact-sheet
+[9] https://clinicaltrials.gov/study/NCT04443062
+[10] https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00186-5/fulltext
+[12] https://www.cancer.org/cancer/types/prostate-cancer/treating/psa-levels-after-treatment.html
+[13] https://pmc.ncbi.nlm.nih.gov/articles/PMC6746181
+[14] https://www.fda.gov/drugs/cancer-approvals/fda-approves-lutetium-lu-177-vipivotide-tetraxetan-androgen-receptor-pathway-inhibitor-therapy
+[15] https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215833s037lbl.pdf
+[17] https://pubmed.ncbi.nlm.nih.gov/35809752 — Pascual et al. ESMO ctDNA recommendations (2022)

@@ -13,6 +13,8 @@ Research notes and filed articles for **imaging & biomarkers**.
 
 ## Filed items
 
+- [BULLSEYE and the Rubanov video: evidence audit, 7 December 2026](../papers/psma-pet-ct-prostate-cancer-evidence/index.md#2026-bullseye-can-lutetium-replace-adt-or-prove-cure) — Why negative PET, undetectable PSA and negative MRD cannot certify cure; includes assay limitations, PSA after radiation and PSMA-targeting/normal-tissue cautions.
+
 - [2026-11-16 weekly scan](../updates/2026-11-16.md) — A 68-study evidence map supports biomarkers as pathway-dependent MRI adjuncts, not interchangeable rule-out tests. TRAP ctDNA and the 13,893-patient PROMISE PSMA-volume analysis provide prognostic associations, not validated treatment-selection rules; PROMISE used an internal registry split and did not perform multivariable clinical adjustment in this comparison.
 
 - [2026-11-09 weekly scan](../updates/2026-11-09.md) — Imaging/biomarker update: a 33,759-patient MRI analysis found strong pooled PI-RADS performance but substantial centre-level heterogeneity, strengthening local-calibration and safety-netting cautions; a 1,010-patient prospective mCRPC cohort found materially different prognostic associations across individual HRR genes, arguing against treating every “HRR-positive” result as equivalent.
