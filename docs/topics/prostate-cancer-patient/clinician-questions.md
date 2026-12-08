@@ -17,6 +17,10 @@ For a role-by-role guide to who may be involved, see [Clinician Roles in Prostat
 - What side effects are most likely for someone in my situation?
 - How many similar cases do you manage per year?
 - Should I get a second opinion or multidisciplinary review?
+- For SBRT versus surgery, is the claimed advantage about urinary/sexual/bowel function, cancer control or survival, and does the study match my risk group?
+- If cribriform/intraductal disease is relevant, should specialist pathology review change the plan, and what can biopsy miss?
+- After prostatectomy, what PSA trend should prompt early salvage assessment, which region would be treated, and what evidence supports five fractions versus a longer schedule?
+- [Detailed Roach/SBRT/salvage appraisal](../../papers/sbrt-surgery-long-term-salvage-evidence/index.md).
 
 ## Follow-up
 

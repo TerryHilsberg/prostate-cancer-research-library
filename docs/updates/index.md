@@ -2,6 +2,8 @@
 
 Weekly research updates and focused evidence updates are listed here in reverse chronological order.
 
+- [2026-12-08 — Mack Roach: SBRT versus surgery, late mortality and salvage](2026-12-08.md) — Direct functional evidence versus indirect cancer-control inference; checks years 10–20 deaths and distinguishes post-RP bed salvage, nodal MDT and reirradiation.
+
 - [2026-12-07 — Exercise survival review + BULLSEYE audit + weekly scan](2026-12-07.md) — Added the BJSM exercise-survival review and prostate-applicability/INTERVAL-GAP4 correction; preserves the BULLSEYE/MRD audit and the weekly scan on biopsy, surgery, imaging, radiation and systemic treatment.
 
 - [2026-11-30 — Weekly prostate cancer literature and guideline scan](2026-11-30.md) — PSA screening benefits and harms; England’s new family-history advice; follow-up after MRI; radiation after surgery; and survival and diabetes outcomes in metastatic disease.

@@ -41,6 +41,8 @@ Be especially cautious with:
 
 ## Filed items
 
+- [Mack Roach talk audit: SBRT, surgery, late deaths and salvage](../papers/sbrt-surgery-long-term-salvage-evidence/index.md) — PACE-A supports urinary/sexual benefits with a bowel trade-off; PACE-B does not compare SBRT with surgery. Adds cribriform subgroup cautions, late-mortality denominators and distinct postoperative salvage evidence.
+
 - [How often does radiation follow prostatectomy?](../updates/2026-11-30.md#before-prostatectomy-how-often-does-radiation-follow) — An English NHS cohort gives five-year estimates by preoperative grade, stage and PSA. Ask about the chance and side effects of needing both treatments rather than comparing surgery alone with radiation alone. Receipt of radiation is not itself a recurrence rate.
 
 - [PACE-NODES: early bowel effects](../updates/2026-11-23.md) — In high-risk localized disease, treating pelvic nodes as well as the prostate in five sessions increased moderate or worse bowel effects within 12 weeks (28.0% versus 21.3%). Cancer-control and late safety results are pending. Ask what benefit the extra treatment area might offer and whether bowel dose limits can be met.

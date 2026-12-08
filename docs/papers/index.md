@@ -4,6 +4,8 @@ This section can hold deeper notes on individual papers or curated paper collect
 
 ## Curated collections
 
+- [SBRT versus surgery, late mortality and salvage: Mack Roach talk audit](sbrt-surgery-long-term-salvage-evidence/index.md) — grades the primary-treatment comparisons, checks the years 10–20 death claim against a slide-matched cohort, and distinguishes post-prostatectomy bed salvage from nodal SBRT and repeat radiation.
+
 - [Exercise and Prostate Cancer: Evidence Map](exercise-prostate-cancer-evidence/index.md) — best available evidence on exercise/physical activity before diagnosis, after diagnosis, during treatment, and after treatment/survivorship; includes a [2026 BJSM survival-review appraisal and INTERVAL-GAP4 correction](exercise-prostate-cancer-evidence/index.md#exercise-survival-review-2026).
 - [Nutrition and Prostate Cancer: Evidence Map](nutrition-prostate-cancer-evidence/index.md) — best available evidence on diet, dietary patterns, metabolic health, fasting mimicking diet/protein-IGF-mTOR questions, and selected supplements before diagnosis, after diagnosis, during treatment, and after treatment/survivorship.
 - [Blood Pressure, Hypertension, and Prostate Cancer: Evidence Map](blood-pressure-prostate-cancer-evidence/index.md) — literature review on blood pressure/hypertension, prostate cancer incidence/fatal risk, recurrence uncertainty, and treatment-related hypertension/cardiovascular risk.

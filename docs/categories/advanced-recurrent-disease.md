@@ -13,6 +13,8 @@ Research notes and filed articles for **advanced & recurrent disease**.
 
 ## Filed items
 
+- [Mack Roach talk audit: SBRT, surgery, late deaths and salvage](../papers/sbrt-surgery-long-term-salvage-evidence/index.md) — Separates early prostate-bed salvage after surgery from nodal MDT and reirradiation after prior radiation; reviews field size, ADT, SHORTER/SCIMITAR and the danger of delaying low-PSA salvage.
+
 - [BULLSEYE and the Rubanov video: evidence audit, 7 December 2026](../papers/psma-pet-ct-prostate-cancer-evidence/index.md#2026-bullseye-can-lutetium-replace-adt-or-prove-cure) — BULLSEYE and ADT deferral: promising phase 2 control in selected oligorecurrence, not superiority over active ADT or proof of cure; distinguishes the previously reviewed LUNAR trial and current hormone-backbone approvals.
 
 - **Nodal recurrence after previous radiation:** If the team proposes 15 rather than 25 visits, ask how it will account for the previous radiation field and monitor late bowel and bladder effects. [RHAPSODY](https://pubmed.ncbi.nlm.nih.gov/43137945/) was a small randomized safety trial, not proof of equal safety or disease control.

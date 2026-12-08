@@ -2,6 +2,8 @@
 
 ## Patient-facing bottom line
 
+**Related December 2026 appraisal:** [Mack Roach on SBRT, surgery and late mortality](../sbrt-surgery-long-term-salvage-evidence/index.md). A large share of prostate-cancer deaths may occur late in selected cohorts, but that is not a universal 50–80% rule or permission to defer indicated treatment; see the separate early-salvage discussion.
+
 A recurring argument in prostate-cancer literature is that, until cancer has produced visible metastases, trials such as **PIVOT** and **ProtecT** show little or no survival value from immediate surgery or radiotherapy compared with observation/monitoring. That argument is most defensible for **low-risk** and some carefully selected **favourable intermediate-risk** prostate cancers. It becomes much weaker when applied to **high-risk nonmetastatic** disease.
 
 For a patient with high-risk localized or locally advanced prostate cancer and no metastases on conventional imaging or PSMA PET/CT, the key issue is not simply whether metastases are visible today. It is the probability that untreated local disease will progress, seed microscopic metastases, require later systemic therapy, or cause prostate-cancer death over the patient's expected lifetime. The strongest reading of the evidence is:

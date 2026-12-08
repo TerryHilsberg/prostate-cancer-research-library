@@ -35,6 +35,7 @@ nav:
       - LDL-Lowering, Statins, PCSK9, and Advanced Prostate Cancer Evidence: papers/ldl-lowering-statin-pcsk9-advanced-prostate-cancer-evidence/index.md
       - STIs, UTIs, and PSA Evidence: papers/infections-psa-evidence/index.md
       - Transperineal vs Transrectal Biopsy Evidence: papers/transperineal-transrectal-biopsy-evidence/index.md
+      - SBRT, Surgery, Late Mortality and Salvage: papers/sbrt-surgery-long-term-salvage-evidence/index.md
       - High-Risk Nonmetastatic Treatment Evidence: papers/high-risk-nonmetastatic-localized-treatment-evidence/index.md
       - Focal Therapy for Localized Prostate Cancer Evidence: papers/focal-therapy-localized-prostate-cancer-evidence/index.md
       - AI and Integrated Test Decision Support Evidence: papers/ai-integrated-prostate-cancer-decision-support-evidence/index.md
@@ -45,6 +46,7 @@ nav:
       - Genetic and Epigenetic Risk Evidence: papers/genetic-epigenetic-risk-prostate-cancer-evidence/index.md
   - Updates:
       - Latest Updates: updates/index.md
+      - 2026-12-08 Roach SBRT and Salvage Audit: updates/2026-12-08.md
       - 2026-12-07 Exercise + BULLSEYE + Scan: updates/2026-12-07.md
       - 2026-11-30 Weekly Scan: updates/2026-11-30.md
       - 2026-11-23 Weekly Scan: updates/2026-11-23.md

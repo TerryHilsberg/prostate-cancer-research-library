@@ -20,6 +20,7 @@ For help understanding which specialist is usually involved at each point, see [
 ## C. If cancer is found
 
 - Grade Group/Gleason score
+- Cribriform/intraductal morphology, whether specialist pathology review would change management, and the limits of a negative biopsy finding ([Roach appraisal](../../papers/sbrt-surgery-long-term-salvage-evidence/index.md#sbrt-versus-rp))
 - Number and percentage of positive cores
 - PSA, PSA density, MRI lesion size, clinical stage
 - Whether genomic classifier or [PSMA PET/CT](../../papers/psma-pet-ct-prostate-cancer-evidence/index.md) is relevant
@@ -42,3 +43,11 @@ For help understanding which specialist is usually involved at each point, see [
 - Sexual function
 - Bowel symptoms
 - Fatigue, mood, sleep, pain, metabolic health, and quality of life, including baseline assessment and change over time
+
+## F. If PSA persists or rises after prostatectomy
+
+- Confirm the trend and discuss referral timing using pathology, PSA level/doubling time, recovery and health; late cancer mortality is not a reason to ignore an early salvage opportunity.
+- Distinguish microscopic prostate-bed disease, a visible local recurrence, pelvic nodal relapse and distant oligorecurrence; the target and prior radiation history change the relevant evidence.
+- Ask whether the proposed schedule is conventional, moderately hypofractionated or five-fraction postoperative SBRT, and what supports its late safety and disease control.
+- Ask whether a negative PSMA PET could miss microscopic disease and whether it should alter—rather than automatically postpone—salvage planning.
+- [Evidence and clinician-discussion guide](../../papers/sbrt-surgery-long-term-salvage-evidence/index.md#salvage-after-rp).
