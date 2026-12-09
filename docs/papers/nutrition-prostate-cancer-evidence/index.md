@@ -1,6 +1,6 @@
 # Nutrition and Prostate Cancer: Evidence Map
 
-Retrieved: **2026-09-26**  
+Retrieved: **2026-09-26**; microbiome/video appraisal added **2026-12-09**
 Category: **Nutrition**  
 Scope: diet, dietary patterns, body composition, metabolic health, and selected supplements before diagnosis, after diagnosis, during treatment, and after treatment/survivorship.
 
@@ -16,9 +16,16 @@ Scope: diet, dietary patterns, body composition, metabolic health, and selected 
 | **During treatment / ADT** | Diet and weight-management interventions may help cardiometabolic risk, weight, insulin resistance, and function during ADT, but evidence is smaller and not primarily about cancer control. | Low-to-moderate interventional evidence for metabolic/supportive outcomes | Should I have dietitian support for ADT-related weight, glucose, lipids, muscle, and cardiovascular risk? |
 | **After treatment / survivorship** | Better diet quality and Mediterranean/plant-forward patterns are linked to better outcomes in some survivorship studies, but evidence remains mostly observational. UCSF/PCF-style guidance to emphasize plant foods and limit processed meat, saturated fat, whole milk, high egg intake, and poultry with skin is broadly consistent with this page. The most specific dairy signal is for **whole/full-fat milk after diagnosis**, not for all dairy, and should be framed as risk-reduction/supportive-care advice rather than proven recurrence-prevention. | Moderate observational evidence; limited prostate-specific intervention evidence | What dietary pattern best supports recovery, cardiovascular health, weight, bowel function, muscle preservation, bone health, and long-term survivorship? |
 
+## Diet and the gut microbiome: what is actionable now?
+
+The [PCRI Michael Liss/Mark Moyad talk appraisal](microbiome-pcri-liss.md) adds practical fibre guidance and separates emerging microbiome research from established nutrition care. The Australian/New Zealand adequate intake for adult men is **30 g fibre/day**—a general nutrition reference, not a prostate-cancer treatment dose. Discuss gradual increases and varied plant foods with an oncology dietitian; bowel symptoms during treatment may require a different plan. See the linked appraisal for primary studies and Australian guidance.
+
+**Research/safety watchlist:** PRIMUS is an observational microbiome signature, not a validated target for preventing progression or deciding whether to biopsy. A 208-man randomised probiotic/prebiotic study reported favourable PSA dynamics with a specific combined preparation, but not proof of reduced metastases or death. A small folic-acid-reduction feasibility study did not establish cancer benefit; do not interpret the video as advice to stop prescribed folate or avoid fortified bread. In Australia, buying bread from a bakery does not reliably avoid folic-acid fortification. [Read the claim-by-claim audit, limitations, references and clinician questions](microbiome-pcri-liss.md).
+
 ## Nutrition topics covered
 
 - **Dietary patterns**: Mediterranean, plant-based, healthy diet indices, Western/inflammatory patterns.
+- **Gut microbiome and precision nutrition**: [PCRI talk audit](microbiome-pcri-liss.md), food-based fibre, PRIMUS testing limitations, bacterial androgen biology, probiotic PSA signals, and folate/fortified-bread cautions.
 - **Single foods/nutrients**: dairy/calcium, whole milk vs low-fat/non-fat dairy, eggs/choline, red/processed meat, poultry with skin vs skinless poultry, tomato sauce/lycopene, fish/omega-3 and omega-6 balance.
 - **Active surveillance interventions**: vegetable-rich diet counseling, omega-3/low omega-6 diet plus fish oil, weight-loss diet/exercise programs.
 - **ADT/metabolic support**: low-carbohydrate diet plus walking, diet/exercise behavior programs.

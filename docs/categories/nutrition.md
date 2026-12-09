@@ -41,6 +41,10 @@ Be especially cautious with:
 
 - [Nutrition and Prostate Cancer: Evidence Map](../papers/nutrition-prostate-cancer-evidence/index.md) — curated evidence summary covering diet and dietary patterns before diagnosis, after diagnosis, during treatment/ADT, and after treatment/survivorship. Includes incidence evidence, active surveillance studies and trials, ADT/metabolic-support interventions, survivorship nutrition reviews, UCSF video appraisal on dairy/eggs/meat after treatment, and a patient-facing appraisal of Prof Valter Longo's fasting mimicking diet (FMD), protein/IGF-1/mTOR framework, and safety trade-offs.
 
+## Diet and the microbiome: practical guidance versus research
+
+The [PCRI Liss/Moyad microbiome talk appraisal](../papers/nutrition-prostate-cancer-evidence/microbiome-pcri-liss.md) covers a gap in this category: gradual food-based fibre increases, varied plant foods, and dietitian support, with treatment-related bowel symptoms taking priority over a universal fibre target. It also assesses PRIMUS stool testing, bacterial androgen mechanisms, a randomised probiotic/prebiotic PSA signal, and the limited folate-restriction evidence. **None is presented as a proven microbiome-directed anticancer diet or an endorsement of commercial testing/supplements.** The appraisal includes an Australian correction: bakery bread is not automatically free of added folic acid.
+
 ## Current evidence summary
 
 | Patient phase | Summary |

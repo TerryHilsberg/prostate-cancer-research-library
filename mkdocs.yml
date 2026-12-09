@@ -30,6 +30,7 @@ nav:
       - Paper Repository: papers/index.md
       - Exercise and Prostate Cancer Evidence: papers/exercise-prostate-cancer-evidence/index.md
       - Nutrition and Prostate Cancer Evidence: papers/nutrition-prostate-cancer-evidence/index.md
+      - Diet and Microbiome PCRI Talk Appraisal: papers/nutrition-prostate-cancer-evidence/microbiome-pcri-liss.md
       - Blood Pressure and Prostate Cancer Evidence: papers/blood-pressure-prostate-cancer-evidence/index.md
       - Cardiovascular Risk by Radical Treatment Type Evidence: papers/cardiovascular-risk-by-radical-treatment-prostate-cancer-evidence/index.md
       - LDL-Lowering, Statins, PCSK9, and Advanced Prostate Cancer Evidence: papers/ldl-lowering-statin-pcsk9-advanced-prostate-cancer-evidence/index.md
@@ -46,6 +47,7 @@ nav:
       - Genetic and Epigenetic Risk Evidence: papers/genetic-epigenetic-risk-prostate-cancer-evidence/index.md
   - Updates:
       - Latest Updates: updates/index.md
+      - 2026-12-09 Diet and Microbiome Audit: updates/2026-12-09.md
       - 2026-12-08 Roach SBRT and Salvage Audit: updates/2026-12-08.md
       - 2026-12-07 Exercise + BULLSEYE + Scan: updates/2026-12-07.md
       - 2026-11-30 Weekly Scan: updates/2026-11-30.md

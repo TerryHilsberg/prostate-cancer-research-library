@@ -2,6 +2,8 @@
 
 Weekly research updates and focused evidence updates are listed here in reverse chronological order.
 
+- [2026-12-09 — Diet and microbiome: PCRI Liss/Moyad talk appraisal](2026-12-09.md) — Adds practical fibre guidance and critically reviews PRIMUS testing, bacterial androgen mechanisms, probiotic PSA signals and folate restriction, including an Australian bread-fortification correction.
+
 - [2026-12-08 — Mack Roach: SBRT versus surgery, late mortality and salvage](2026-12-08.md) — Direct functional evidence versus indirect cancer-control inference; checks years 10–20 deaths and distinguishes post-RP bed salvage, nodal MDT and reirradiation.
 
 - [2026-12-07 — Exercise survival review + BULLSEYE audit + weekly scan](2026-12-07.md) — Added the BJSM exercise-survival review and prostate-applicability/INTERVAL-GAP4 correction; preserves the BULLSEYE/MRD audit and the weekly scan on biopsy, surgery, imaging, radiation and systemic treatment.
